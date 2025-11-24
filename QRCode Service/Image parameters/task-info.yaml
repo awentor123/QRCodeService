@@ -1,0 +1,26 @@
+type: edu
+files:
+  - name: src/qrcodeapi/Application.java
+    visible: true
+    learner_created: false
+  - name: src/resources/application.properties
+    visible: true
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: test/QRCodeApiTest.java
+    visible: false
+    learner_created: false
+  - name: src/qrcodeapi/image.java
+    visible: true
+    learner_created: true
+  - name: src/qrcodeapi/Rest.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/385/stages/2292/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 24 Nov 2025 03:24:06 UTC"
+record: 3
